@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="http://cdn.tailwindcss.com"></script>
+    <title>Bibliotek</title>
+  </head>
+  <body
+    class="min-h-[100vh] bg-blue-900 from-slate-800 to-slate-700 text-white"
+  >
+    <header class="text-center mt-10">
+      <h1 class="text-3xl">Bibliotek</h1>
+    </header>
+    <main class="mt-10">
+      <div class="w-[55rem] mx-auto mt-8 bg-white/25 p-3 rounded-lg">
+        <form id="bookForm">
+          <div class="form-control my-4 mx-auto flex w-3/4 items-center">
+            <label for="title" class="mr-4 text-xl w-40">Titel</label>
+            <input
+              type="text"
+              id="title"
+              name="title"
+              class="text-slate-800 p-1 flex-1 rounded-lg"
+            />
+          </div>
+          <div class="form-control my-4 mx-auto flex w-3/4 items-center">
+            <label for="author" class="mr-4 text-xl w-40">Författare</label>
+            <input
+              type="text"
+              id="author"
+              name="author"
+              class="text-slate-800 p-1 flex-1 rounded-lg"
+            />
+          </div>
+          <div class="form-control my-4 mx-auto flex w-3/4 items-center">
+            <label for="year" class="mr-4 text-xl w-40">Publiceringsår</label>
+            <input
+              type="text"
+              id="year"
+              name="year"
+              class="text-slate-800 p-1 flex-1 rounded-lg"
+            />
+          </div>
+          <div class="form-control my-4 mx-auto flex w-3/4 items-center">
+            <label for="available" class="text-xl mr-4 w-40">Tillgänglig</label>
+            <select
+              id="available"
+              name="available"
+              class="bg-white text-slate-800 p-1 flex-1 rounded-lg"
+            >
+              <option value="green">Ja</option>
+              <option value="red">Nej</option>
+            </select>
+          </div>
+          <div
+            class="form-control my-4 mx-auto flex w-3/4 items-center justify-end gap-4"
+          >
+            <button
+              class="rounded-lg px-4 py-1 bg-slate-200 text-slate-800 hover:bg-slate-300"
+              type="reset"
+            >
+              Rensa
+            </button>
+            <button
+              class="rounded-lg px-4 py-1 bg-slate-200 text-slate-800 hover:bg-slate-300"
+              type="submit"
+            >
+              Skicka
+            </button>
+          </div>
+        </form>
+      </div>
+      <div id="listContainer"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
